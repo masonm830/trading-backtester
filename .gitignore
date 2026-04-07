@@ -1,0 +1,5 @@
+asonmarden@masons-mbp trading-backtester % venv/
+data/
+__pycache__/
+*.pyc
+.env
