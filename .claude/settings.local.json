@@ -1,9 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(pip install:*)",
-      "Bash(source venv/bin/activate)",
-      "Bash(npm install:*)"
-    ]
-  }
-}
